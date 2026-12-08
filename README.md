@@ -1,16 +1,37 @@
-## Hi there 👋
+![Laura Sarmiento — Building software. Thinking in systems.](assets/banner.svg)
 
-<!--
-**laurasg0/laurasg0** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Hey, I'm Laura.
 
-Here are some ideas to get you started:
+Full-Stack Software Developer based in Spain. I enjoy understanding how things work, connecting the pieces and building software with purpose.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Currently developing web and mobile applications at **Estudio YOBO**.
+
+## My engineering toolkit
+
+| Area | Technologies |
+| --- | --- |
+| Languages | TypeScript · JavaScript · Python · SQL |
+| Frontend & Mobile | React · React Native · Expo · Tailwind CSS |
+| Backend & Data | GraphQL · Prisma · PostgreSQL · Supabase · Node.js |
+| Tools & Infrastructure | Git · Docker · GitHub Actions · Nginx |
+
+*Technologies I've used across professional, personal and academic projects.*
+
+## Beyond the code
+
+I'm interested in software architecture, system design, product development and applied AI.
+
+I care as much about how software is built as I do about making it work.
+
+## Personal & academic projects
+
+| Project | Description |
+| --- | --- |
+| **Plum** | Strength training and fitness companion — in development. |
+| **DuoChef** | A shared space for recipes and memories — in development. |
+| **Dinero** | Personal finance management with local storage. |
+| **Balanzen** | Class booking and multi-location management platform — final degree project. |
+
+## Let's connect
+
+[LinkedIn](https://www.linkedin.com/in/laura-sarmiento-garcia)

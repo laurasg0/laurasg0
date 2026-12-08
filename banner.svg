@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380">
+<defs><pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#E2E8ED" stroke-opacity=".055"/></pattern></defs>
+<rect width="1200" height="380" rx="12" fill="#172333"/><rect width="1200" height="380" rx="12" fill="url(#grid)"/>
+<g stroke="#FF9854" stroke-width="2" fill="none" opacity=".65"><path d="M0 60H85V170H205V280H85V380 M85 170H25V280H85 M205 280H270V345H340 M205 280V170H270V60H340"/></g>
+<g fill="#FF9854"><circle cx="85" cy="60" r="6"/><circle cx="85" cy="170" r="6"/><circle cx="205" cy="170" r="6"/><circle cx="205" cy="280" r="6"/><circle cx="85" cy="280" r="6"/><circle cx="270" cy="345" r="6"/><circle cx="270" cy="60" r="6"/><circle cx="340" cy="60" r="6"/></g>
+<g font-family="Inter, Arial, sans-serif"><text x="390" y="78" fill="#E2E8ED" font-size="22" letter-spacing="5">LAURA SARMIENTO</text><text x="386" y="163" fill="#FFFFFF" font-size="62" font-weight="700">Building software.</text><text x="386" y="237" fill="#FF9854" font-size="62" font-weight="700">Thinking in systems.</text><path d="M390 277H1135" stroke="#466A82"/><text x="390" y="321" fill="#E2E8ED" font-size="19" letter-spacing="3">ENGINEERING / PRODUCT / ARCHITECTURE</text></g></svg>
