@@ -1,4 +1,4 @@
-![Laura Sarmiento — Building software. Thinking in systems.](assets/banner.svg)
+![Laura Sarmiento — Building software. Thinking in systems.](./banner.svg)
 
 ## Hey, I'm Laura.
 
